@@ -1,0 +1,3 @@
+Image: car.jpg
+Plate Number: 22BH6517A
+Confidence: 0.67
